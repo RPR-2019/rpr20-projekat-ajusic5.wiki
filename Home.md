@@ -9,7 +9,8 @@ Pitanja:
 
 3. Da li se vodi evidencija o zakazanim terminima i šta treba učiniti ukoliko pacijent pokuša da zakaže termin koji je već zauzet?
 
-4. Da li je moguće otkazivanje termina i ukoliko jeste, koja/e vrste korisnika ima(ju) tu mogućnost?
+4. Da li je moguće otkazivanje termina i ukoliko jeste, koja/e vrste korisnika ima(ju) tu mogućnost i koje podatke je potrebno unijeti da bi se mogao 
+   termin otkazati?
 
 5. Da li je za neku vrstu korisnika potrebna prijava zbog osjetljivosti podataka kojim ta vrsta korisnika ima pristup i ukoliko jeste, navesti vrstu 
    korisnika i podatke koji su u pitanju? ( npr. ljekar jer ima pristup zdravstvenim kartonima pacijenata, ...)
